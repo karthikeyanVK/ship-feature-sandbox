@@ -19,4 +19,9 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, subtract, multiply, divide };
+function average(numbers) {
+  const total = numbers.reduce((sum, n) => add(sum, n), 0);
+  return divide(total, numbers.length);
+}
+
+module.exports = { add, subtract, multiply, divide, average };
